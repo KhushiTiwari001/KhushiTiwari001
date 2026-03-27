@@ -1,16 +1,26 @@
-## Hi there 👋
+## Khushi Tiwari
 
-<!--
-**KhushiTiwari001/KhushiTiwari001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Data Science Student
+  <br/>
 
-Here are some ideas to get you started:
+💎 &nbsp; **Currently, I spend most of my time across building cool things:**
+- Building **Resume Analyser** - I'm building a resume analyser to fix my resume and learn alongside.
+      <br/>
+          <br/>
+          
+📕 &nbsp;**Latest Blog Posts**
+<!-- BLOG-POST-LIST:START -->
+- [Why do I believe in what I believe in](NA)
+- [A Bold Experiment with Myself](NA)
+- [Surveys I'm collecting data for](NA)
+- [Thoughts behind Nynexa](NA)
+<!-- BLOG-POST-LIST:END -->
+ 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+<br/>
+
+<a href="https://github.com/KhushiTiwari001/github-profile-views-counter">
+    <img src="https://komarev.com/ghpvc/?username=KhushiTiwari001">
+</a>
+<a href="https://github.com/KhushiTiwari001?tab=followers"><img src="https://img.shields.io/github/followers/KhushiTiwari001?label=Followers&style=social" alt="GitHub Badge"></a>
